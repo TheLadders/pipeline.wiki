@@ -12,6 +12,7 @@
 https://docs.mesosphere.com/services/troubleshooting/
 
 ## Installing the Command-Line CLI 
+Must install pip, python, curl, and virtualenv installed or this will not work
 https://docs.mesosphere.com/using/cli/
 
 ## SSH'ing into Mesos Master 
