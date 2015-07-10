@@ -11,3 +11,6 @@
 ## Cluster Logs
 https://docs.mesosphere.com/services/troubleshooting/
 
+## Installing the Command-Line CLI 
+https://docs.mesosphere.com/using/cli/
+
