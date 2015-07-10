@@ -5,7 +5,7 @@ Click on the Outputs tab once the cluster is successfully created.
 This will show you the Mesos Master <hostname>.
 
 ## Useful Links
-http://[hostname]
-http://[hostname]/master
+* http://[hostname]
+* http://[hostname]/master
 
 
