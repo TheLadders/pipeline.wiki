@@ -14,3 +14,7 @@ https://docs.mesosphere.com/services/troubleshooting/
 ## Installing the Command-Line CLI 
 https://docs.mesosphere.com/using/cli/
 
+## SSH'ing into Mesos Master 
+https://docs.mesosphere.com/services/sshcluster/
+
+
