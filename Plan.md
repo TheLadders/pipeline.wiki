@@ -1,24 +1,25 @@
 ## Deployment
-There's still 2 options for Deployment:
-
 ### Docker-based 
 * Owner = Fregly
 * Still working through some final details of the Docker image in github.  Early version of the image already uploaded to DockerHub.  90% ready.
-* Mesos/AWS-based
-* Owner = Jason Swartz
+
+or
+
+### Mesos/DDCOS + AWS/GCE
+* Owner = Jason Swartz and Evan Chan
 * Should strive for this if possible.  Everyone loves Mesos and DCOS!
 * Requires pre-warming Mesos/DCOS+AWS for all students the day before given the long (and error-prone) provisioning process
 * Mesos CLI requires python and a few python packages installed locally (this took me a while to undo my crappy installation of python - thanks, Jason Swartz!)
 * Backup for CLI is Docker-based client with consistent python libraries installed.  However, this leads to potential boot2docker installation issues on individual laptops.  (Might as well just do everything in Docker?)
 
-
 ## Data Simulation Script
-
 ### Kafka Rest API (Owner = Ewen/Jesse)
 * Currently works in Docker image
 * DCOS+AWS does not install Kafka Rest Proxy with currently "dcos package install kafka" on Mesos
 * Likely requires a separate service (marathon-based?) as well as public slaves
 * Lots of existing training examples use Python/curl + REST
+
+or
 
 ### Java API (Owner = Ewen/Jesse) ###
 * Better suited to a Scala conference (thin Scala layer around Java API)
@@ -28,11 +29,16 @@ There's still 2 options for Deployment:
 * apache zeppelin
 * or both!
 
-## [TODO] Workshop Talks
+## Workshop Talks
 
-### Notebook UI (60 mins)
-* Apache Zeppelin - Moon Soo Lee (creator of Zeppelin) just moved to SF.  I'm trying to get him to come talk!!!
+### Deployment
+* Docker
+and/or
+* Mesos/DCOS + AWS/GCE
+
+### Notebooks (60 mins)
 * Spark-Notebook:  Andy will be in town to give his talk
+* Apache Zeppelin - Moon Soo Lee (creator of Zeppelin) just moved to SF.  (I'm trying to get him to come talk.)
 
 ### Kafka (60 mins)
 * Ewen and Jesse to demo and present technical deep dive of Kafka
@@ -40,7 +46,7 @@ There's still 2 options for Deployment:
 
 ### Job Server (30 mins)
 * Evan to demo and present technical deep dive of Spark Job Server
-* Demo submitting the Kafka Spark Streaming app
+* Demo submitting the live Kafka Spark Streaming app that we'll be using
 
 ### Kafka + Spark Streaming (30 mins)
 * Fregly to demo and present technical deep dive of Spark Streaming, Kafka-Spark Streaming Connector, KafkaRDD
@@ -59,10 +65,11 @@ There's still 2 options for Deployment:
 * Jason to get the Mesos/DCOS/AWS deployment environment working
 * Jason to hopefully get authorization from Mesosphere to sponsor the AWS costs for everyone (~50 students?)
 ### Chris Fregly
-* Fregly to work with IBM to discuss Live Streaming (~500-1000 students?)
 * Fregly to continue working on Docker deployment
 * Fregly to finalize Zeppelin-based notebook demos
+* Fregly to work with IBM to discuss Live Streaming (~500-1000 students?)
 * Fregly to finalize Cassandra setup scripts (Keyspace, ColumnFamily, etc) 
+* Fregly to work with Moon Soo Lee to come talk about Zeppelin
 ### Ewan and Jesse
 * Ewen and Jesse to work with Jason to get Kafka REST Proxy 
 ### Andy
