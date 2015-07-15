@@ -32,9 +32,11 @@ or
 ## Workshop Talks
 
 ### Deployment
-* Docker
+* Docker (Fregly/Ryan?)
+
 and/or
-* Mesos/DCOS + AWS/GCE
+
+* Mesos/DCOS + AWS/GCE (Jason/Evan?)
 
 ### Notebooks (60 mins)
 * Spark-Notebook:  Andy will be in town to give his talk
@@ -64,16 +66,20 @@ and/or
 * Jason to document the Mesos/DCOS/AWS Setup Process more fully on the wiki - including web-based, public-facing Kafka REST API, Zeppelin, and spark-notebook 
 * Jason to get the Mesos/DCOS/AWS deployment environment working
 * Jason to hopefully get authorization from Mesosphere to sponsor the AWS costs for everyone (~50 students?)
+
 ### Chris Fregly
 * Fregly to continue working on Docker deployment
 * Fregly to finalize Zeppelin-based notebook demos
 * Fregly to work with IBM to discuss Live Streaming (~500-1000 students?)
 * Fregly to finalize Cassandra setup scripts (Keyspace, ColumnFamily, etc) 
 * Fregly to work with Moon Soo Lee to come talk about Zeppelin
+
 ### Ewan and Jesse
 * Ewen and Jesse to work with Jason to get Kafka REST Proxy 
+
 ### Andy
 * Andy to work with Jason to get spark-notebook installed on Mesos/DCOS/AWS
+
 ### Evan Chan
 * Evan/ to work with Jason to get public-facing connectivity to Cassandra 
 * Evan to document setting up the Cassandra CLI to connect to Cassandra running on Mesos/DCOS/AWS
