@@ -2,6 +2,7 @@
 ### Docker-based 
 * Owner = Fregly
 * Still working through some final details of the Docker image in github.  Early version of the image already uploaded to DockerHub.  90% ready.
+* Local DockerHub repo to avoid wifi congestion for 2-3GB image download
 
 or
 
@@ -81,6 +82,9 @@ and/or
 * Andy to work with Jason to get spark-notebook installed on Mesos/DCOS/AWS
 
 ### Evan Chan
-* Evan/ to work with Jason to get public-facing connectivity to Cassandra 
+* Evan to work with Jason to get public-facing connectivity to Cassandra 
 * Evan to document setting up the Cassandra CLI to connect to Cassandra running on Mesos/DCOS/AWS
 * Evan to finalize Spark Job Server, Spark SQL/DataFrames demo and training materials 
+
+### Nilanjan
+* Nilanjan to develop a small Play app against the demo dataset - perhaps a kafka topic/partition viewer?
