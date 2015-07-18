@@ -47,6 +47,9 @@ and/or
 * Ewen and Jesse to demo and present technical deep dive of Kafka
 * Ewen and Jesse to create Kafka producer against dating dataset
 
+### Play Framework (30 mins)
+* Nilanjan to demo and present technical deep dive of Play
+
 ### Job Server (30 mins)
 * Evan to demo and present technical deep dive of Spark Job Server
 * Demo submitting the live Kafka Spark Streaming app that we'll be using
