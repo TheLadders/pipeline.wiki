@@ -1,6 +1,8 @@
-Dataset is courtesy of the following:  http://www.occamslab.com/petricek/data/
+Original Link to Dataset
+* http://www.occamslab.com/petricek/data/
 
-License and README:  https://s3.amazonaws.com/fluxcapacitor.com/datasets/readme.txt
+License and README
+* https://s3.amazonaws.com/fluxcapacitor.com/datasets/readme.txt
 
 GZip (70MB)
 * https://s3.amazonaws.com/fluxcapacitor.com/datasets/ratings.dat.gz
