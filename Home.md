@@ -1,1 +1,1 @@
-Welcome to the pipeline wiki!
+Welcome to the Pipeline Wiki!
