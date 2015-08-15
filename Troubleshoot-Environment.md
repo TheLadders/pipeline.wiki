@@ -44,7 +44,7 @@ java.nio.channels.ClosedChannelException
 	at com.bythebay.pipeline.spark.streaming.StreamingRatings$.main(StreamingRatings.scala:39)
 	at com.bythebay.pipeline.spark.streaming.StreamingRatings.main(StreamingRatings.scala)
 ```
-* You likely have not started your services using `flux-start.sh`.
+* You likely have not started your services using `bythebay-start.sh`.
 * Or there was an issue starting your Spark Master and Worker services. 
 
 ### Caused by: java.io.FileNotFoundException: datasets/dating/ratings.csv (No such file or directory)
