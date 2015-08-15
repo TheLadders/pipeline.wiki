@@ -1,5 +1,3 @@
-TODO:  UPDATE ALL OF THIS!!!!
-
 [0. Architecture Overview](https://github.com/bythebay/pipeline/wiki/Architecture-Overview)
 
 [1. Start Docker](https://github.com/bythebay/pipeline/wiki/Start-Docker)
