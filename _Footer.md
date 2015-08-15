@@ -1,0 +1,1 @@
+Follow the [Wiki](https://github.com/bythebay/pipeline/wiki) to continue exploring -->
