@@ -4,7 +4,7 @@
 ```
 root@[docker]$ cqlsh
 
-cqlsh> USE pipeline; SELECT fromuserid, touserid, rating, batchtime FROM ratings LIMIT 10;
+cqlsh> USE pipeline; SELECT fromuserid, touserid, rating, batchtime FROM real_time_ratings LIMIT 10;
 
  fromuserid | touserid | batchtime|    rating
 ------------+----------+----------+-----------
@@ -26,7 +26,7 @@ cqlsh> USE pipeline; SELECT fromuserid, touserid, rating, batchtime FROM ratings
 * Query the Hive ThriftServer directly inside of Docker
 ```
 root@[docker]$ beeline -u jdbc:hive2://127.0.0.1:10000 -n hiveuser -p ''
-0: jdbc:hive2://127.0.0.1:10000> SELECT id, gender FROM gender LIMIT 100;
+0: jdbc:hive2://127.0.0.1:10000> SELECT id, gender FROM gender_json_file LIMIT 100;
 ```
 
 ### Tableau Integration
