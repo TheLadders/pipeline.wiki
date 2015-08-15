@@ -45,11 +45,6 @@ Table:  <Your Spark SQL Table>
 
 ## Using Notebooks for Ad Hoc Data Analysis
 
-### Apache Zeppelin
-```
-macosx-laptop$ open http://$(boot2docker ip 2>/dev/null):38080
-```
-
 ### Spark-Notebook
 ```
 macosx-laptop$ open http://$(boot2docker ip 2>/dev/null):39000
