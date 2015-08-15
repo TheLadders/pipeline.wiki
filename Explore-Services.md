@@ -16,10 +16,10 @@ root@docker$ spark-submit --class org.apache.spark.examples.SparkPi --master spa
 root@docker$ cqlsh
 cqlsh> use pipeline;
 
-cqlsh:pipeline> select fromuserid, touserid, rating, batchtime from ratings;
+cqlsh:pipeline> select fromuserid, touserid, rating, batchtime from real_time_ratings;
 
- fromuserid | touserid | rating | batchtime
-------------+----------+--------+-----------
+ fromuserid | touserid | batchtime | ratings
+------------+----------+-----------+---------
 
 (0 rows)
 
@@ -66,7 +66,7 @@ mysql>
 Run the following to test with Beeline
 ```
 root@docker$ beeline -u jdbc:hive2://127.0.0.1:10000 -n hiveuser -p ''
-0: jdbc:hive2://127.0.0.1:10000> SELECT id, gender FROM gender LIMIT 10;
+0: jdbc:hive2://127.0.0.1:10000> SELECT id, gender FROM gender_json_file LIMIT 10;
 +-----+---------+
 | id  | gender  |
 +-----+---------+
@@ -85,17 +85,14 @@ root@docker$ beeline -u jdbc:hive2://127.0.0.1:10000 -n hiveuser -p ''
 
 ## Test from Outside boot2docker and the Docker Container
 * **DO NOT TYPE `exit` AS THIS WILL STOP YOUR CONTAINER**
-* Launch a new macosx-laptop$ terminal
+* USE A COMBO OF `ctrl-p ctrl-q` TO EXIT WITHOUT STOPPING YOUR CONTAINER!!
+* OR Launch a new macosx-laptop$ terminal
+
 * Run the commands below to verify your setup
 * `open` opens a browser on a Mac
 * The IP of boot2docker (and therefore your Docker Container) is as follows
 ```
 macosx-laptop$ boot2docker ip
-```
-
-### Apache2 HTTP Server
-```
-macosx-laptop$ open http://$(boot2docker ip 2>/dev/null):30080
 ```
 
 ### Kafka REST API Proxy
@@ -118,27 +115,8 @@ macosx-laptop$ open http://$(boot2docker ip 2>/dev/null):36060
 macosx-laptop$ open http://$(boot2docker ip 2>/dev/null):36061
 ```
 
-### Tachyon Web UI
-```
-macosx-laptop$ open http://$(boot2docker ip 2>/dev/null):39999
-```
-
 ### Spark Notebook
 ```
 macosx-laptop$ open http://$(boot2docker ip 2>/dev/null):39000
 ```
 
-### ElasticSearch REST API
-```
-macosx-laptop$ open http://$(boot2docker ip 2>/dev/null):39200/_cat/indices?v
-```
-
-### Kibana and Logstash
-```
-macosx-laptop$ open http://$(boot2docker ip 2>/dev/null):35601
-```
-
-### Ganglia
-```
-macosx-laptop$ open http://$(boot2docker ip 2>/dev/null):30080/ganglia
-```
