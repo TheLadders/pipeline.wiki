@@ -3,7 +3,7 @@
 ```
 root@docker$ source ~/pipeline/bythebay-setup.sh
 ```
-###--->  Don't **^** Forget the `source` `.` Above!  <---
+###--->  Don't **^** Forget the `source` Above!  <---
 
 ### Verify the Following:
 * The output of `export` 
