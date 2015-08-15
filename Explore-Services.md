@@ -100,11 +100,6 @@ macosx-laptop$ boot2docker ip
 macosx-laptop$ open http://$(boot2docker ip 2>/dev/null):34042/topics
 ```
 
-### Apache Zeppelin Web UI
-```
-macosx-laptop$ open http://$(boot2docker ip 2>/dev/null):38080
-```
-
 ### Apache Spark Master Admin Web UI
 ```
 macosx-laptop$ open http://$(boot2docker ip 2>/dev/null):36060
