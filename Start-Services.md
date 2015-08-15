@@ -1,9 +1,9 @@
 * At this point, you are inside of the Docker Container.
 * Source the following script to setup and start the pipeline services.
 ```
-root@docker$ source ~/pipeline/bythebay-setup.sh
+root@docker$ cd ~/pipeline && source ~/pipeline/bythebay-setup.sh
 ```
-###--->  Don't **^** Forget the `source` Above!  <---
+###--->  Don't **^** Forget the `source` **^** Above!  <---
 
 ### Verify the Following:
 * The output of `export` 
