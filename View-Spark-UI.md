@@ -1,19 +1,19 @@
-The IP of boot2docker (and therefore your Docker container) is as follows
+The IP of your Docker Container is as follows
 ```
-macosx-laptop$ boot2docker ip
+macosx-laptop$ docker-machine ip pipelinebythebay
 ```
 
 ### Apache Spark Master Admin Web UI
 ```
-macosx-laptop$ open http://$(boot2docker ip 2>/dev/null):36060
+macosx-laptop$ open http://<ip-from-above>:36060
 ```
 
 ### Apache Spark Worker Admin Web UI
 ```
-macosx-laptop$ open http://$(boot2docker ip 2>/dev/null):36061
+macosx-laptop$ open http://<ip-from-above>:36061
 ```
 
 ### Tachyon Web UI
 ```
-macosx-laptop$ open http://$(boot2docker ip 2>/dev/null):39999
+macosx-laptop$ open http://<ip-from-above>:39999
 ```
