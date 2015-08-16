@@ -14,6 +14,8 @@
 
 [7. Analyze Data](https://github.com/bythebay/pipeline/wiki/Analyze-Data)
 
-[8. Troubleshoot Environment](https://github.com/bythebay/pipeline/wiki/Troubleshoot-Environment)
+[8. Spark Job Server](https://github.com/bythebay/pipeline/wiki/Job-Server)
 
-[9. Stop Services](https://github.com/fluxcapacitor/pipeline/wiki/Stop-Services)
+[9. Troubleshoot Environment](https://github.com/bythebay/pipeline/wiki/Troubleshoot-Environment)
+
+[10. Stop Services](https://github.com/fluxcapacitor/pipeline/wiki/Stop-Services)
