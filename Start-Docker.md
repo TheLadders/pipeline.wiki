@@ -3,8 +3,38 @@
 
 ## 1. USB Install: Install using Docker Toolbox
 
-* Follow [this README](usbstick/README.md) in the `usbstick/` folder.  
-* This will download all of the things needed to install Docker, Docker Toolbox, and get your environment up and running on OSX.
+Run this pkg 
+
+```sh
+osx/DockerToolbox-1.8.0a.pkg
+```
+
+After you have installed the docker binaries using the .pkg file you can create the docker-machine you need.
+
+This script will do everything for you.
+
+```sh
+./install-pipeline.sh
+```
+
+After the script creates a docker-machine called pipelinebythebay with 5gb of ram allocated you will need to setup your shell environment by running 
+
+```sh
+eval "$(docker-machine env pipelinebythebay)"
+```
+
+If you need the external IP address of your docker-machine to access services on it you can use this command.
+
+```sh
+docker-machine ip pipelinebythebay
+```
+
+Another example of using it in a script might be.  Since I have a bash alias to open chrome. This opens the spark notebook in crhome.
+
+```sh
+alias openchrome='/Applications/Google\ Chrome.app/Contents/MacOS/Google\ Chrome --kiosk'
+openchrome http://$(docker-machine ip pipelinebythebay):39000
+```
 
 ## 2: You already have Docker, or are running Linux, do the following
 * Pull the pipeline image
