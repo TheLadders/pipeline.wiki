@@ -93,6 +93,8 @@ root@docker$ beeline -u jdbc:hive2://127.0.0.1:10000 -n hiveuser -p ''
 macosx-laptop$ docker-machine ip pipelinebythebay
 ```
 
+On Linux just use 'localhost', no need to install and use docker-machine.
+
 ### Kafka REST API Proxy
 * `open` opens a browser on a Mac
 ```
