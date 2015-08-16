@@ -14,7 +14,3 @@ macosx-laptop$ open http://<ip-from-above>:36060
 macosx-laptop$ open http://<ip-from-above>:36061
 ```
 
-### Tachyon Web UI
-```
-macosx-laptop$ open http://<ip-from-above>:39999
-```
