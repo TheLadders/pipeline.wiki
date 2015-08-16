@@ -1,7 +1,7 @@
 * You need to be able to run Docker containers, which probably means a virtual machine (unless you are running Linux) with at least 5GB, preferably 8GB of RAM in it, and need to be configured for multiple cores. 
-* If you already have Docker, skip to the second step.
+* Choose either Option 1 or Option 2, then proceed to "Start the container"
 
-## 1. USB Install: Install using Docker Toolbox
+## Option 1. USB Install: Install using Docker Toolbox
 
 OSX: Double click on this pkg 
 
@@ -42,14 +42,11 @@ alias openchrome='/Applications/Google\ Chrome.app/Contents/MacOS/Google\ Chrome
 openchrome http://$(docker-machine ip pipelinebythebay):39000
 ```
 
-## 2: You already have Docker, or are running Linux, do the following
+## Option 2: You already have Docker, or are running Linux, do the following
 
 * Linux: install docker: `curl -sSL https://get.docker.com/ | sh`
 
-* Pull the pipeline image
-```
-docker pull bythebay/pipeline
-```
+* From the USB stick (to avoid a lengthy download):  `docker load < <usbpath>/usbstick/pipelinebythebay.tar`
 * Verify image is downloaded
 ```
 docker images
