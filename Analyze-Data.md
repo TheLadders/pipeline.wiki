@@ -2,7 +2,7 @@
 ### Cassandra's CQLSH
 * Query Cassandra directly inside of Docker
 ```
-root@[docker]$ cqlsh
+root@docker$ cqlsh
 
 cqlsh> USE pipeline; SELECT fromuserid, touserid, rating, batchtime FROM real_time_ratings LIMIT 10;
 
@@ -25,7 +25,7 @@ cqlsh> USE pipeline; SELECT fromuserid, touserid, rating, batchtime FROM real_ti
 ### Beeline's HiveQL CLI
 * Query the Hive ThriftServer directly inside of Docker
 ```
-root@[docker]$ beeline -u jdbc:hive2://127.0.0.1:10000 -n hiveuser -p ''
+root@docker$ beeline -u jdbc:hive2://127.0.0.1:10000 -n hiveuser -p ''
 0: jdbc:hive2://127.0.0.1:10000> SELECT id, gender FROM gender_json_file LIMIT 100;
 ```
 
@@ -44,8 +44,11 @@ Table:  <Your Spark SQL Table>
 
 
 ## Using Notebooks for Ad Hoc Data Analysis
-
 ### Spark-Notebook
+* Get the IP of your Docker Container
 ```
-macosx-laptop$ open http://$(boot2docker ip 2>/dev/null):39000
+macosx-laptop$ docker-machine ip pipelinebythebay
+```
+```
+macosx-laptop$ open http://<ip-from-above>:39000
 ``
