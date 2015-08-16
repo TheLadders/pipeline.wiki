@@ -29,19 +29,6 @@ root@docker$ beeline -u jdbc:hive2://127.0.0.1:10000 -n hiveuser -p ''
 0: jdbc:hive2://127.0.0.1:10000> SELECT id, gender FROM gender_json_file LIMIT 100;
 ```
 
-### Tableau Integration
-* Query the Hive ThriftServer outside of Docker on port 30000
-* Connect Tableau to Spark SQL using the following
-```
-Select Spark SQL Integration 
-Server:  Result of `boot2docker ip` (ie. 192.168.59.103)
-Port:  30000
-Username:  hiveuser
-Password:  <empty>
-Schema:  Default
-Table:  <Your Spark SQL Table> 
-```
-
 
 ## Using Notebooks for Ad Hoc Data Analysis
 ### Spark-Notebook
