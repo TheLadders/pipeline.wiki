@@ -2,3 +2,4 @@ Welcome to the By The Bay Pipeline Training Wiki!
 
 ![](http://bigdatascala.bythebay.io/cimages/BigDataScalaByTheBay_logo.png)
 ![](http://spark.apache.org/images/spark-logo.png)
+![](https://upload.wikimedia.org/wikipedia/commons/a/a0/Cassandra_logo.png)
