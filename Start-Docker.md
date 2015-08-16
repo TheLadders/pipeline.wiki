@@ -3,10 +3,16 @@
 
 ## 1. USB Install: Install using Docker Toolbox
 
-Double click on this pkg 
+OSX: Double click on this pkg 
 
 ```sh
 osx/DockerToolbox-1.8.1b.pkg
+```
+
+Windows: Run this exe
+
+```sh
+windows/DockerToolbox-1.8.0a.exe
 ```
 
 Next, start the "Docker Quickstart Terminal" app.
@@ -36,6 +42,9 @@ openchrome http://$(docker-machine ip pipelinebythebay):39000
 ```
 
 ## 2: You already have Docker, or are running Linux, do the following
+
+* Linux: install docker: `curl -sSL https://get.docker.com/ | sh`
+
 * Pull the pipeline image
 ```
 docker pull bythebay/pipeline
