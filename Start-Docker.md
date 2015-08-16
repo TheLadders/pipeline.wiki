@@ -3,15 +3,14 @@
 
 ## 1. USB Install: Install using Docker Toolbox
 
-Run this pkg 
+Double click on this pkg 
 
 ```sh
-osx/DockerToolbox-1.8.0a.pkg
+osx/DockerToolbox-1.8.1b.pkg
 ```
 
-After you have installed the docker binaries using the .pkg file you can create the docker-machine you need.
-
-This script will do everything for you.
+Next, start the "Docker Quickstart Terminal" app.
+Go back to the USB stick and run this script:
 
 ```sh
 ./install-pipeline.sh
