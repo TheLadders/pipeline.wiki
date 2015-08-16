@@ -84,18 +84,15 @@ root@docker$ beeline -u jdbc:hive2://127.0.0.1:10000 -n hiveuser -p ''
 ```
 
 ## Test from Outside boot2docker and the Docker Container
-* **DO NOT TYPE `exit` AS THIS WILL STOP YOUR CONTAINER**
-* USE A COMBO OF `ctrl-p ctrl-q` TO EXIT WITHOUT STOPPING YOUR CONTAINER!!
-* OR Launch a new macosx-laptop$ terminal
-
-* Run the commands below to verify your setup
-* `open` opens a browser on a Mac
-* The IP of boot2docker (and therefore your Docker Container) is as follows
+* Launch a new local macosx or windows terminal
+* Run the commands below - in the new terminal - to verify your setup
+* The IP of your Docker Container can be found here:
 ```
 macosx-laptop$ docker-machine ip pipelinebythebay
 ```
 
 ### Kafka REST API Proxy
+* `open` opens a browser on a Mac
 ```
 macosx-laptop$ open http://<ip-from-above>:34042/topics
 ```
