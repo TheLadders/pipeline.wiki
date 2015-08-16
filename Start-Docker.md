@@ -16,6 +16,7 @@ windows/DockerToolbox-1.8.0a.exe
 ```
 
 Next, start the "Docker Quickstart Terminal" app.
+
 Go back to the USB stick and run this script:
 
 ```sh
