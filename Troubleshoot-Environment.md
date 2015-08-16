@@ -17,13 +17,7 @@ NOTE: If docker fills up the root partition of your VM, then docker daemon might
 ### Are you trying to connect to a TLS-enabled daemon without TLS?  
 * Make sure you've run the following
 ```
-eval $(boot2docker shellinit)
-```
-You should also add the following exports the following in your MacOS X `~/.bash_profile`
-```
-export DOCKER_TLS_VERIFY=1
-export DOCKER_HOST=tcp://192.168.59.103:2376
-export DOCKER_CERT_PATH=/Users/[YOUR_USERNAME]/.boot2docker/certs/boot2docker-vm
+eval "$(docker-machine env pipelinebythebay)"
 ```
 
 ### java.nio.channels.ClosedChannelException
@@ -83,6 +77,3 @@ macosx-laptop$ boot2docker up
 spark.executor.cores=2
 spark.cores.max=2
 ```
-
-### Help Me!
-Feel free to email help@fluxcapacitor.com for help.  We love to help!
