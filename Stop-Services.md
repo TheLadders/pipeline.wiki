@@ -9,7 +9,7 @@ root@03467bdfe15f:~/pipeline# ./bythebay-stop.sh
 ```
 macosx-laptop$ docker ps
 
-...copy the [container-instance-id]...
+...copy the [CONTAINER ID]...
 
-macosx-laptop$ docker stop [container-instance-id]
+macosx-laptop$ docker stop [CONTAINER ID]
 ```
