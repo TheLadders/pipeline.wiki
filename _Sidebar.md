@@ -18,4 +18,4 @@
 
 [9. Troubleshoot Environment](https://github.com/bythebay/pipeline/wiki/Troubleshoot-Environment)
 
-[10. Stop Services](https://github.com/fluxcapacitor/pipeline/wiki/Stop-Services)
+[10. Stop Services](https://github.com/bythebay/pipeline/wiki/Stop-Services)
