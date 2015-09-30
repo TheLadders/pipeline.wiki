@@ -1,4 +1,4 @@
-[0. Architecture Overview](https://github.com/bythebay/TheLadders/wiki/Architecture-Overview)
+[0. Architecture Overview](https://github.com/TheLadders/wiki/Architecture-Overview)
 
 [1. Start Docker](https://github.com/TheLadders/pipeline/wiki/Start-Docker)
 
@@ -16,6 +16,6 @@
 
 [8. Spark Job Server](https://github.com/TheLadders/pipeline/wiki/Job-Server)
 
-[9. Troubleshoot Environment](https://github.com/bythebay/pipeline/wiki/Troubleshoot-Environment)
+[9. Troubleshoot Environment](https://github.com/TheLadders/pipeline/wiki/Troubleshoot-Environment)
 
 [10. Stop Services](https://github.com/bythebay/pipeline/wiki/Stop-Services)
