@@ -1,4 +1,4 @@
-[0. Architecture Overview](https://github.com/TheLadders/wiki/Architecture-Overview)
+[0. Architecture Overview](https://github.com/TheLadders/pipeline/wiki/Architecture-Overview)
 
 [1. Start Docker](https://github.com/TheLadders/pipeline/wiki/Start-Docker)
 
@@ -18,4 +18,4 @@
 
 [9. Troubleshoot Environment](https://github.com/TheLadders/pipeline/wiki/Troubleshoot-Environment)
 
-[10. Stop Services](https://github.com/bythebay/pipeline/wiki/Stop-Services)
+[10. Stop Services](https://github.com/TheLadders/pipeline/wiki/Stop-Services)
