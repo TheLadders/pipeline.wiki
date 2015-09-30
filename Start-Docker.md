@@ -6,7 +6,7 @@
 OSX: Double click on this pkg 
 
 ```sh
-osx/DockerToolbox-1.8.1b.pkg
+osx/DockerToolbox-1.8.2a.pkg
 ```
 
 Windows: Run this exe
